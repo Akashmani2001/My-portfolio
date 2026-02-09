@@ -1,4 +1,4 @@
-import About from '../assets/about.png'
+import Abouts from '../assets/Abouts.png'
 
 function About() {
 
@@ -11,7 +11,7 @@ function About() {
   return (
     <section  id='about' className='flex flex-col md:flex-row justify-around items-center bg_secondary '>
       <div className=' pb-2 md:w-1/2'>
-        <img src={About}/>
+        <img src={Abouts}/>
       </div>
       <div className=' pl-3 md:w-1/2 flex justify-center '>
           <div className='flex flex-col justify-center text-white'>

@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,500&family=Sriracha&display=swap');
+@import "tailwindcss";
+
+@theme{
+  --font-display: "Sriracha", cursive;
+}
+
+header ul li{
+ @apply px-5;
+}
+
+.bg_primary{
+  background: rgb(85, 81, 227);
+}
+
+.bg_secondary{
+  background: #2b2d77;
+}
+
+.Mobile_nav{
+  @apply fixed top-10 left-0 bg-gray-800 w-full h-40 ;
+}
+
+.Mobile_nav li{
+ @apply w-full h-full text-center border-b-2
+}
+
+.projet_desc{
+  @apply absolute left-0 right-0 bottom-0 top-0 bg-[#2b2d77] opacity-0 duration-500 hover:opacity-100 rounded-lg;
+}
+
+.btn{
+  @apply bg-[#5551e3] px-2 py-2 font-bold hover:border-2 border-white rounded ;
+}
+
+
+
+html{ 
+  scroll-behavior: smooth;
+}
